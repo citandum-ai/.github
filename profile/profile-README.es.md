@@ -17,3 +17,7 @@ Citandum está en fase piloto. Las pantallas marcadas como demostración usan da
 ## Úsalo ahora
 
 Todavía no hay demo pública enlazada. El producto está en piloto, y las pantallas marcadas como demo usan datos de ejemplo. El siguiente paso práctico es una página pública de demo con datos de ejemplo etiquetados, publicada solo después del nuevo front en línea. Responsable: equipo Citandum.
+
+---
+
+Creado por [Camillo Dantas](https://github.com/camillodantas), especialista en SEO para IA y CEO de Success Makers. [camillodantas.com](https://camillodantas.com)

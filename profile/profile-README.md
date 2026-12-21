@@ -16,4 +16,8 @@ Citandum is in pilot stage. Screens labeled as demo use sample data. No citation
 
 ## Use it now
 
-No public demo is linked yet. The product is in pilot, and screens labeled as demo use sample data.
+No public demo is linked yet. The product is in pilot, and screens labeled as demo use sample data. The next practical step is a public demo page with labeled sample data, published only after the new front is live. Owner: Citandum team.
+
+---
+
+Created by [Camillo Dantas](https://github.com/camillodantas), SEO for AI specialist and CEO of Success Makers. [camillodantas.com](https://camillodantas.com)
