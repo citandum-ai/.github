@@ -2,7 +2,7 @@
 
 <h1 align="center">Citandum</h1>
 
-<p align="center">**Acompanhamento de citações em sistemas de IA.**<br>**Perguntas fixas. Fontes por resposta. Data em cada relatório.**</p>
+<p align="center"><strong>Acompanhamento de citações em sistemas de IA.</strong><br><strong>Perguntas fixas. Fontes por resposta. Data em cada relatório.</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>Português</strong> · <a href="profile-README.es.md">Español</a></p>
 
