@@ -2,7 +2,7 @@
 
 <h1 align="center">Citandum</h1>
 
-<p align="center">**Seguimiento de citas en sistemas de IA.**<br>**Preguntas fijas. Fuentes por respuesta. Fecha en cada informe.**</p>
+<p align="center"><strong>Seguimiento de citas en sistemas de IA.</strong><br><strong>Preguntas fijas. Fuentes por respuesta. Fecha en cada informe.</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="profile-README.pt.md">Português</a> · <strong>Español</strong></p>
 
